@@ -69,7 +69,7 @@ chat-sql-chainlit/
 ├── seed_data.py        # Generate fake data with Faker
 ├── chainlit.md         # Welcome screen content
 ├── requirements.txt    # Python dependencies
-├── .env                # API keys (never commit this!)
+├── .env                # API keys 
 └── shop.db             # SQLite DB — auto-created on first seed
 ```
 
@@ -261,19 +261,8 @@ pandas
 python-dotenv
 ```
 
+--
 ---
-
-## 🔒 Security Notes
-
-- **Never commit `.env`** — add it to `.gitignore`
-- The app executes AI-generated SQL directly. For production, use a **read-only database user**
-- Set usage limits on your Groq API key in the [Groq console](https://console.groq.com)
-
----
-
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
