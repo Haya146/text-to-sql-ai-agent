@@ -1,0 +1,8 @@
+chainlit
+langchain
+langchain-groq
+langchain-community
+sqlalchemy
+faker
+pandas
+python-dotenv
